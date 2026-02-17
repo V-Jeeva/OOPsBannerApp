@@ -1,0 +1,13 @@
+# Ignore compiled Java class files
+*.class
+
+# Ignore the output directory
+out/
+bin/
+
+# Ignore IntelliJ IDEA files
+.idea/
+*.iml
+
+# Ignore VS Code settings
+.vscode/
